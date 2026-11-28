@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0px;
+}
+
+body {
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0px;
+}
+
+.wrapper {
+    background-image: url(images/bubuzayny.png), url(images/trvka.jpg);
+    background-size: cover, cover;
+    background-position: center center, center center;
+    background-repeat: no-repeat, no-repeat;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.title {
+    color: rgb(96, 241, 67);
+    margin-bottom: 15px;
+    font-family: 'Gabriola', cursive;
+    font-size: 45px;
+    animation: textAppear 3s both;
+}
+
+.congratulation {
+    color: rgb(96, 241, 67);
+    font-family: 'Gabriola', cursive;
+    max-width: 700px;
+    margin: 0 0 20px 0;
+    font-size: 25px;
+    background: rgba(45, 20, 8, 0.8);
+
+    border-radius: 70px;
+    padding: 30px;
+    animation: cardApear 1.5s ease-out, textAppear 3.5s both;
+}
+
+@keyframes cardApear {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.link {
+    text-decoration: none;
+    color: #fff;
+    border: solid rgb(96, 241, 67);
+    border-radius: 20px;
+    background-color: rgb(96, 241, 67);
+    display: block;
+    width: 200px;
+    justify-content: center;
+    font-family: 'Gabriola', cursive;
+    text-align: center;
+    padding: 8px 15px;
+    transition: 0.5s;
+    font-size: 20px;
+    align-items: center;
+    margin: 10px auto;
+    animation: pulse 2s infinite, textAppear 3s both;
+}
+
+.link:hover {
+    transition: 0.7s;
+    color: aqua;
+    background-color: blue;
+    border: solid blue;
+    transform: scale(1.08);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(170, 57, 119, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(133, 63, 63, 0);
+    }
+}
+
+@keyframes textAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
